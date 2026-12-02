@@ -1,7 +1,7 @@
 # HydroBloom
 
 <p align="center">
-  <img src="frontend/public/logo.png" alt="HydroBloom — Smart Watering Irrigation" width="320">
+  <img src="app-icon.png" alt="HydroBloom — Smart Watering Irrigation" width="320">
 </p>
 
 HydroBloom is a smart irrigation app paired with an ESP32-based garden
